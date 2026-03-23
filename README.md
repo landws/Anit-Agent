@@ -1,4 +1,4 @@
-# Anit-Agent
+# Anti-Agent
 Anti-Agent represents an important research &amp; product direction.
 
 防止你的应用被 AI / Agent / RPA / CLI 自动操控 —— 完整落地方案
@@ -110,4 +110,4 @@ Mac：禁用 AX 无障碍服务
 不让 AI/RPA 操作 =
 封接口 + 乱界面 + 验真人 + 查环境 + 绑设备
  
-要不要整理一份 Windows / Linux / Web 三端 可直接落地的配置清单 + 检测代码片段？你的应用是桌面端、Web、还是移动端。
+要整理一份 Windows / Linux / Web 三端的配置清单 + 检测代码，支持桌面端、Web、移动端。
